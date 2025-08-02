@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Focus-Friendly Input Bar</title>
+  <style>
+    body { font-family: Arial, sans-serif; width: 250px; margin: 0; padding: 10px; }
+    #mode { font-weight: bold; margin-bottom: 10px; }
+    button { padding: 6px 12px; font-size: 1em; }
+    #apiKeyInput { width: 100%; margin-top: 10px; margin-bottom: 5px; }
+    #apiKeyLabel { font-size: 0.95em; color: #333; }
+    #apiKeySaved { color: green; font-size: 0.9em; display: none; }
+  </style>
+</head>
+<body>
+  <h2>Focus-Friendly Input Bar</h2>
+  <div id="mode">Mode: <span id="modeName">Habit</span></div>
+  <button id="toggleMode">Toggle Mode</button>
+  <hr>
+  <div id="apiKeyLabel">LLM API Key (OpenAI):</div>
+  <input type="password" id="apiKeyInput" placeholder="Enter API key...">
+  <button id="saveApiKey">Save Key</button>
+  <div id="apiKeySaved">API key saved!</div>
+  <script src="popup.js"></script>
+</body>
+</html> 
